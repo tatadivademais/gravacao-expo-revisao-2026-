@@ -9,7 +9,7 @@ export default function App() {
     
     <GluestackUIProvider mode="dark">
       <View style={styles.container}>
-       <Button ClassName="bg-fuchsia-500">
+       <Button className="bg-fuchsia-500">
          <ButtonText>Primeiro Botão</ButtonText>
        </Button>
     </View>
