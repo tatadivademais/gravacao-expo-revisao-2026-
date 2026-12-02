@@ -1,97 +1,112 @@
 import { Box } from '@/components/ui/box';
-import { Text } from 'react-native';
+import { Text, Pressable, StatusBar } from 'react-native';
 import { useRouter } from 'expo-router';
 
 export default function Pagina1() {
   const router = useRouter();
 
   return (
-    <Box className="flex-1 bg-[#0F0F12] px-6 pt-16">
+    <Box className="flex-1 bg-[#090711] px-6 pt-16">
+      <StatusBar barStyle="light-content" backgroundColor="#090711" />
 
-      {/* Cabeçalho */}
-      <Box className="mb-8">
-        <Text className="text-gray-400 text-sm">
-          BOM DIA 
-        </Text>
+      {/* CABEÇALHO */}
+     <Box className="mb-12">
+  <Text className="text-purple-400 text-xs font-bold tracking-[3px] mb-2">
+    SEU UNIVERSO MUSICAL
+  </Text>
 
-        <Text className="text-white text-3xl font-extrabold mt-1">
-          Descubra músicas
-        </Text>
-      </Box>
+  <Text className="text-white text-4xl font-black">
+    Music<Text className="text-purple-400">Search.</Text>
+  </Text>
 
-      {/* Destaque */}
-      <Box className="bg-[#7C3AED] rounded-3xl p-6 mb-8">
-        <Text className="text-purple-200 text-sm font-bold">
-          TOCANDO AGORA
-        </Text>
+  <Text className="text-gray-500 text-sm mt-2">
+    Descubra, explore e curta músicas.
+  </Text>
+</Box>
 
-        <Text className="text-white text-2xl font-extrabold mt-3">
-          We Will Not Be Lovers
-        </Text>
-
-        <Text className="text-purple-200 mt-1">
-          The Waterboys
-        </Text>
-
-        <Box className="bg-white rounded-full w-14 h-14 items-center justify-center mt-6">
-          <Text className="text-[#7C3AED] text-xl">
-            ▶
-          </Text>
-        </Box>
-      </Box>
-
-      {/* Título */}
-      <Box className="flex-row justify-between items-center mb-4">
-        <Text className="text-white text-xl font-bold">
-          Recomendados
-        </Text>
-
-        <Text className="text-purple-400 text-sm">
-          Ver tudo
-        </Text>
-      </Box>
-
-      {/* Músicas */}
-      <Box className="bg-[#19191F] rounded-2xl p-4 mb-3 flex-row items-center">
-        <Box className="bg-pink-500 w-14 h-14 rounded-xl items-center justify-center">
-          <Text className="text-2xl">🎵</Text>
-        </Box>
-
-        <Box className="ml-4 flex-1">
-          <Text className="text-white font-bold">
-            Midnight Sun
+      {/* CONTEÚDO PRINCIPAL */}
+      <Box className="flex-1 justify-center pb-10">
+        <Box className="items-center mb-10">
+          <Text className="text-purple-400 text-xs font-bold tracking-[4px] mb-4">
+            
           </Text>
 
-          <Text className="text-gray-500 text-sm mt-1">
-            Zara Larsson
+          <Text className="text-white text-4xl font-black text-center leading-tight">
+            Sua música.
+          </Text>
+
+          <Text className="text-purple-400 text-4xl font-black text-center leading-tight">
+            Seu universo.
+          </Text>
+
+          <Text className="text-gray-400 text-sm text-center leading-6 mt-5 px-3">
+            Explore músicas, encontre artistas e descubra novas possibilidades
+            através da música.
           </Text>
         </Box>
 
-        <Text className="text-gray-400 text-xl">
-          ⋮
+        {/* BOTÃO PÁGINA 4 */}
+        <Pressable
+          onPress={() => router.push('/Pagina4')}
+          className="bg-purple-600 rounded-2xl py-5 px-5 flex-row items-center justify-center mb-4"
+          style={styles.botao}
+        >
+          <Text className="text-white text-lg mr-3"></Text>
+          <Text className="text-white font-bold text-base">
+            Explorar músicas
+          </Text>
+          <Text className="text-white text-lg ml-3"></Text>
+        </Pressable>
+
+        {/* BOTÃO PÁGINA 2 */}
+        <Pressable
+          onPress={() => router.push('/Pagina2')}
+          className="bg-purple-600 rounded-2xl py-5 px-5 flex-row items-center justify-center mb-4"
+          style={styles.botao}
+        >
+          <Text className="text-white text-lg mr-3"></Text>
+          <Text className="text-white font-bold text-base">
+            Minhas curtidas
+          </Text>
+          <Text className="text-white text-lg ml-3"></Text>
+        </Pressable>
+
+        {/* BOTÃO PÁGINA 3 */}
+        <Pressable
+          onPress={() => router.push('/Pagina3')}
+          className="bg-purple-600 rounded-2xl py-5 px-5 flex-row items-center justify-center"
+          style={styles.botao}
+        >
+          <Text className="text-white text-lg mr-3"></Text>
+          <Text className="text-white font-bold text-base">
+            Minha biblioteca
+          </Text>
+          <Text className="text-white text-lg ml-3"></Text>
+        </Pressable>
+
+        <Text className="text-gray-600 text-xs text-center mt-5">
+          Encontre sua próxima música favorita.
         </Text>
       </Box>
 
-      <Box className="bg-[#19191F] rounded-2xl p-4 flex-row items-center">
-        <Box className="bg-blue-500 w-14 h-14 rounded-xl items-center justify-center">
-          <Text className="text-2xl">🎧</Text>
-        </Box>
+      {/* RODAPÉ */}
+      <Box className="items-center pb-5">
+        <Box className="h-px bg-[#30223F] w-full mb-5" />
 
-        <Box className="ml-4 flex-1">
-          <Text className="text-white font-bold">
-            Universo
-          </Text>
-
-          <Text className="text-gray-500 text-sm mt-1">
-             BK' e JXNV$
-          </Text>
-        </Box>
-
-        <Text className="text-gray-400 text-xl">
-          ⋮
+        <Text className="text-gray-600 text-xs mt-2">
+          Desenvolvido para DDM I • 2026
         </Text>
       </Box>
-
     </Box>
   );
 }
+
+const styles = {
+  botao: {
+    shadowColor: '#9333EA',
+    shadowOffset: { width: 0, height: 5 },
+    shadowOpacity: 0.25,
+    shadowRadius: 12,
+    elevation: 6,
+  },
+};

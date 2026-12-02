@@ -15,6 +15,7 @@
     "@legendapp/motion": "^2.4.0",
     "babel-preset-expo": "~54.0.10",
     "expo": "~54.0.36",
+    "expo-audio": "~1.1.1",
     "expo-constants": "~18.0.14",
     "expo-linking": "~8.0.12",
     "expo-router": "~6.0.24",

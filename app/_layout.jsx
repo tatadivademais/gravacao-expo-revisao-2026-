@@ -1,4 +1,4 @@
-import { StyleSheet, Text, View } from 'react-native';
+ import { StyleSheet, Text, View } from 'react-native';
 import { GluestackUIProvider } from '@/components/ui/gluestack-ui-provider';
 import '@/global.css';
 import { Tabs } from "expo-router";
@@ -21,11 +21,13 @@ export default function App() {
           <Ionicons name="person-outline" size={size} color={color} />
         )}}/>
 
+        <Tabs.Screen name='Pagina4'  options={{title: "MusicSearch", tabBarIcon: ({ color, size })=> (
+          <Ionicons name="person-outline" size={size} color={color} />
+        )}}/>
+
          <Tabs.Screen name='index' options={{href: null}}/>
        </Tabs>
     </GluestackUIProvider>
   
   );
 }
-
-
